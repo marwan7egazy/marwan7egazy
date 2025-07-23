@@ -6,7 +6,7 @@
 
 ###
 
-<p align="left">- I'm a front-end developer, content creator.</p>
+<p align="left">- hey.</p>
 
 ###
 

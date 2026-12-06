@@ -27,7 +27,69 @@ jobs:
             dist/snake.svg
             dist/snake-dark.svg?palette=github-dark
 
-      - name: Publish animations to the contribution-snake branch
+      - name: Generate profile statistics
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PROFILE_LOGIN: ${{ github.repository_owner }}
+        run: |
+          gh api graphql --raw-field login="$PROFILE_LOGIN" --raw-field query='
+            query($login: String!) {
+              user(login: $login) {
+                followers(first: 1) { totalCount }
+                repositories(first: 1, ownerAffiliations: [OWNER], privacy: PUBLIC) { totalCount }
+                contributionsCollection {
+                  contributionCalendar { totalContributions }
+                  totalPullRequestContributions
+                }
+              }
+            }' > "$RUNNER_TEMP/profile-stats.json"
+
+          python3 - "$RUNNER_TEMP/profile-stats.json" <<'PY'
+          import json
+          import sys
+          from pathlib import Path
+
+          profile = json.loads(Path(sys.argv[1]).read_text(encoding="utf-8"))["data"]["user"]
+          contributions = profile["contributionsCollection"]
+          stats = (
+              ("Contributions", "Past year", contributions["contributionCalendar"]["totalContributions"]),
+              ("Pull requests", "Past year", contributions["totalPullRequestContributions"]),
+              ("Public repos", "", profile["repositories"]["totalCount"]),
+              ("Followers", "", profile["followers"]["totalCount"]),
+          )
+
+          summary = "; ".join(
+              f"{value:,} {label.lower()}" + (f" ({period.lower()})" if period else "")
+              for label, period, value in stats
+          )
+          columns = []
+          for index, (label, period, value) in enumerate(stats):
+              x = 105 + index * 210
+              period_text = f'<text x="{x}" y="106" class="period">{period}</text>' if period else ""
+              columns.append(f"""
+                <text x="{x}" y="54" class="value">{value:,}</text>
+                <text x="{x}" y="82" class="label">{label}</text>
+                {period_text}""")
+
+          svg = f"""<svg xmlns="http://www.w3.org/2000/svg" width="840" height="126" viewBox="0 0 840 126"
+               role="img" aria-labelledby="title description">
+            <title id="title">GitHub statistics</title>
+            <desc id="description">{summary}</desc>
+            <style>
+              text {{ font-family: system-ui, sans-serif; text-anchor: middle; }}
+              .value {{ fill: #f3f0e4; font-size: 36px; font-weight: 700; }}
+              .label {{ fill: #f3f0e4; font-size: 20px; font-weight: 600; }}
+              .period {{ fill: #b9d5c9; font-size: 16px; }}
+            </style>
+            <rect x="0.5" y="0.5" width="839" height="125" rx="14" fill="#17382f" stroke="#497061"/>
+            <path d="M210 25v76 M420 25v76 M630 25v76" stroke="#497061"/>
+            {''.join(columns)}
+          </svg>
+          """
+          Path("dist/profile-stats.svg").write_text(svg, encoding="utf-8")
+          PY
+
+      - name: Publish profile graphics to the contribution-snake branch
         uses: crazy-max/ghaction-github-pages@1d6ee9b181a81033a16bd707a1401afa978daab4 # v5.0.0
         with:
           target_branch: contribution-snake

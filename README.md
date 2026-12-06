@@ -1,3 +1,5 @@
+![دار الإسلام والتقنية — علم نافع، وتقنية تصنع الأثر](./assets/dar-islam-tech-banner.webp)
+
 <h1 align="center">MARWAN</h1>
 
 ###
@@ -9,6 +11,8 @@
 <p align="left">- hey.</p>
 
 ###
+
+![GitHub statistics for Marwan – contributions and pull requests in the past year, public repositories, and followers](https://raw.githubusercontent.com/marwan7egazy/marwan7egazy/contribution-snake/profile-stats.svg)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/marwan7egazy/marwan7egazy/contribution-snake/snake-dark.svg">

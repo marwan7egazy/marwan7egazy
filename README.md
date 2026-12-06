@@ -9,15 +9,16 @@
   <a href="https://marwan7egazy.vercel.app/"><img src="https://img.shields.io/badge/Website-6D28D9?style=for-the-badge&amp;logo=vercel&amp;logoColor=white" alt="Website"></a>
 </p>
 
-<p align="center">
-  <img align="middle" width="512" alt="GitHub contribution streak and profile statistics" src="https://raw.githubusercontent.com/marwan7egazy/marwan7egazy/contribution-snake/profile-stat-cards.svg">
-  <img align="middle" width="250" alt="Animated illustration of a programmer at a desk" src="https://i.pinimg.com/originals/e4/26/70/e426702edf874b181aced1e2fa5c6cde.gif">
-</p>
-
 <picture>
-  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/marwan7egazy/marwan7egazy/contribution-snake/profile-activity-chart-mobile.svg">
-  <img alt="Weekly GitHub contributions over the past 12 months" src="https://raw.githubusercontent.com/marwan7egazy/marwan7egazy/contribution-snake/profile-activity-chart.svg">
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/marwan7egazy/marwan7egazy/contribution-snake/profile-dashboard-mobile.svg">
+  <img alt="GitHub activity for Marwan Hegazy, including contribution streaks, profile statistics, and a weekly contributions chart" src="https://raw.githubusercontent.com/marwan7egazy/marwan7egazy/contribution-snake/profile-stats.svg">
 </picture>
+
+## Selected work
+
+- **[Dar — Islam & Technology](https://darislamtech.com/)** — Building a nonprofit platform for Islamic learning and practical technology education.
+- **[Abdulaziz Al-Mansoor Real Estate](https://almansoor.info/)** — WordPress development and technical SEO for a property management website.
+- **[Hamad Law Firm](https://hamadlawfirm.sa/)** — WordPress site migration, search indexing, and technical SEO.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/marwan7egazy/marwan7egazy/contribution-snake/snake-dark.svg">

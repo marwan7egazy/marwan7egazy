@@ -101,11 +101,27 @@ def activity_chart(width, weeks):
     return panel + ''.join(elements)
 
 
-def render_svg(width, height, title, description, body):
+def render(width, profile):
+    contributions = profile["contributionsCollection"]
+    calendar = contributions["contributionCalendar"]
+    weeks = calendar["weeks"]
+    daily = {
+        date.fromisoformat(day["date"]): day["contributionCount"]
+        for week in weeks for day in week["contributionDays"]
+    }
+    today = date.fromisoformat(contributions["endedAt"][:10])
+    current, longest = streaks(daily, today)
+    total = calendar["totalContributions"]
+    compact = width < 600
+    panel_width = width if compact else (width - 16) / 2
+    stats_offset = "0 206" if compact else f"{panel_width + 16} 0"
+    chart_offset = 412 if compact else 206
+    height = chart_offset + 238
+
     return f'''<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}"
          viewBox="0 0 {width} {height}" role="img" aria-labelledby="title description">
-  <title id="title">{title}</title>
-  <desc id="description">{description}</desc>
+  <title id="title">Marwan's GitHub activity</title>
+  <desc id="description">{total:,} contributions in the past year. Current streak {current} days. Longest streak {longest} days. Includes GitHub statistics and a weekly contributions chart.</desc>
   <defs>
     <linearGradient id="chart-fill" x2="0" y2="1">
       <stop stop-color="#f3b859" stop-opacity=".55"/>
@@ -123,63 +139,16 @@ def render_svg(width, height, title, description, body):
     .number {{font-size:30px;font-weight:750}}
     .unit {{font-size:14px}}
   </style>
-  {body}
+  <g>{streak_card(panel_width, total, current, longest)}</g>
+  <g transform="translate({stats_offset})">{stats_card(panel_width, contributions, profile)}</g>
+  <g transform="translate(0 {chart_offset})">{activity_chart(width, weeks)}</g>
 </svg>
 '''
-
-
-
-def render_graphics(profile):
-    contributions = profile["contributionsCollection"]
-    calendar = contributions["contributionCalendar"]
-    weeks = calendar["weeks"]
-    daily = {
-        date.fromisoformat(day["date"]): day["contributionCount"]
-        for week in weeks for day in week["contributionDays"]
-    }
-    today = date.fromisoformat(contributions["endedAt"][:10])
-    current, longest = streaks(daily, today)
-    total = calendar["totalContributions"]
-    streak_summary = (
-        f"{total:,} contributions in the past year. "
-        f"Current streak {current} days. Longest streak {longest} days."
-    )
-
-    def summary_cards(width, stats_offset):
-        return f"""
-          <g>{streak_card(width, total, current, longest)}</g>
-          <g transform="translate({stats_offset})">{stats_card(width, contributions, profile)}</g>
-        """
-
-    title = "Marwan's GitHub activity"
-    full_summary = f"{streak_summary} Includes GitHub statistics and a weekly contributions chart."
-    wide_chart = activity_chart(880, weeks)
-    compact_chart = activity_chart(432, weeks)
-    return {
-        "profile-stats.svg": render_svg(
-            880, 444, title, full_summary,
-            f'{summary_cards(432, "448 0")}<g transform="translate(0 206)">{wide_chart}</g>',
-        ),
-        "profile-dashboard-mobile.svg": render_svg(
-            432, 650, title, full_summary,
-            f'{summary_cards(432, "0 206")}<g transform="translate(0 412)">{compact_chart}</g>',
-        ),
-        "profile-stat-cards.svg": render_svg(
-            512, 396, "Contribution streak and GitHub stats", streak_summary,
-            summary_cards(512, "0 206"),
-        ),
-        "profile-activity-chart.svg": render_svg(
-            880, 238, "Contribution activity", "Weekly contributions over the past 12 months.", wide_chart,
-        ),
-        "profile-activity-chart-mobile.svg": render_svg(
-            432, 238, "Contribution activity", "Weekly contributions over the past 12 months.", compact_chart,
-        ),
-    }
 
 
 if __name__ == "__main__":
     profile = json.loads(Path(sys.argv[1]).read_text(encoding="utf-8"))["data"]["user"]
     output = Path(sys.argv[2])
     output.mkdir(parents=True, exist_ok=True)
-    for filename, graphic in render_graphics(profile).items():
-        (output / filename).write_text(graphic, encoding="utf-8")
+    (output / "profile-stats.svg").write_text(render(880, profile), encoding="utf-8")
+    (output / "profile-dashboard-mobile.svg").write_text(render(432, profile), encoding="utf-8")

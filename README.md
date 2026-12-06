@@ -1,15 +1,12 @@
-![Marwan Hegazy · Web Developer and SEO · marwan7egazy · دار الإسلام والتقنية](./assets/profile-cover.png)
+![Marwan Hegazy · Web Developer and SEO · @marwan7egazy · دار الإسلام والتقنية](./assets/profile-cover.png)
 
 <p align="center">
-  <a href="mailto:marawanhegazy99@gmail.com"><img src="./assets/links/email.svg" alt="Email" width="30%"></a>
-  <a href="https://marwan7egazy.vercel.app/"><img src="./assets/links/website.svg" alt="Website" width="30%"></a>
-  <a href="https://www.linkedin.com/in/marwan7egazy/"><img src="./assets/links/linkedin.svg" alt="LinkedIn" width="30%"></a>
-</p>
-
-<p align="center">
-  <a href="https://www.youtube.com/@darislamtech"><img src="./assets/links/dar-youtube.svg" alt="YouTube (@darislamtech)" width="30%"></a>
-  <a href="https://www.youtube.com/@Marwan7egazy"><img src="./assets/links/marwan-youtube.svg" alt="YouTube (@Marwan7egazy)" width="30%"></a>
-  <a href="https://www.instagram.com/marwan7egazy/"><img src="./assets/links/instagram.svg" alt="Instagram" width="30%"></a>
+  <a href="https://www.youtube.com/@Marwan7egazy"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&amp;logo=youtube&amp;logoColor=white" alt="YouTube (@Marwan7egazy)"></a>
+  <a href="https://www.youtube.com/@darislamtech"><img src="https://img.shields.io/badge/Dar%20Islam%20Tech-24483D?style=for-the-badge&amp;logo=youtube&amp;logoColor=white" alt="YouTube (@darislamtech)"></a>
+  <a href="https://www.instagram.com/marwan7egazy/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&amp;logo=instagram&amp;logoColor=white" alt="Instagram"></a>
+  <a href="mailto:marwan7egazy@gmail.com" title="marwan7egazy@gmail.com"><img src="https://img.shields.io/badge/Gmail-333333?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email"></a>
+  <a href="https://www.linkedin.com/in/marwan7egazy/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="https://marwan7egazy.vercel.app/"><img src="https://img.shields.io/badge/Website-6D28D9?style=for-the-badge&amp;logo=vercel&amp;logoColor=white" alt="Website"></a>
 </p>
 
 <picture>

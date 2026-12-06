@@ -1,4 +1,16 @@
-![Marwan Hegazy · Web Developer and SEO · دار الإسلام والتقنية](./assets/profile-cover.png)
+![marwan7egazy](./assets/profile-cover.png)
+
+<p align="center">
+  <a href="mailto:marawanhegazy99@gmail.com">Email</a> ·
+  <a href="https://marwan7egazy.vercel.app/">Website</a> ·
+  <a href="https://www.linkedin.com/in/marwan7egazy/">LinkedIn</a>
+</p>
+
+<p align="center">
+  <a href="https://www.youtube.com/@darislamtech">YouTube (@darislamtech)</a> ·
+  <a href="https://www.youtube.com/@Marwan7egazy">YouTube (@Marwan7egazy)</a> ·
+  <a href="https://www.instagram.com/marwan7egazy/">Instagram</a>
+</p>
 
 <picture>
   <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/marwan7egazy/marwan7egazy/contribution-snake/profile-dashboard-mobile.svg">

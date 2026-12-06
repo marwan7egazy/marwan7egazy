@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="126" viewBox="0 0 840 126"
+     role="img" aria-labelledby="title description">
+  <title id="title">GitHub statistics</title>
+  <desc id="description">1,110 contributions (past year); 60 pull requests (past year); 1 public repos; 0 followers</desc>
+  <style>
+    text { font-family: system-ui, sans-serif; text-anchor: middle; }
+    .value { fill: #f3f0e4; font-size: 36px; font-weight: 700; }
+    .label { fill: #f3f0e4; font-size: 20px; font-weight: 600; }
+    .period { fill: #b9d5c9; font-size: 16px; }
+  </style>
+  <rect x="0.5" y="0.5" width="839" height="125" rx="14" fill="#17382f" stroke="#497061"/>
+  <path d="M210 25v76 M420 25v76 M630 25v76" stroke="#497061"/>
+  
+      <text x="105" y="54" class="value">1,110</text>
+      <text x="105" y="82" class="label">Contributions</text>
+      <text x="105" y="106" class="period">Past year</text>
+      <text x="315" y="54" class="value">60</text>
+      <text x="315" y="82" class="label">Pull requests</text>
+      <text x="315" y="106" class="period">Past year</text>
+      <text x="525" y="54" class="value">1</text>
+      <text x="525" y="82" class="label">Public repos</text>
+      
+      <text x="735" y="54" class="value">0</text>
+      <text x="735" y="82" class="label">Followers</text>
+      
+</svg>

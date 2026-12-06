@@ -9,16 +9,24 @@
   <a href="https://marwan7egazy.vercel.app/"><img src="https://img.shields.io/badge/Website-6D28D9?style=for-the-badge&amp;logo=vercel&amp;logoColor=white" alt="Website"></a>
 </p>
 
+## Selected work
+
+<p>
+  <a href="https://darislamtech.com/"><img src="./assets/work/dar-islam-tech.svg" alt="Dar — Islam &amp; Technology — Founder · Developer · Project Lead. Nonprofit platform for Islamic learning and technology."></a>
+</p>
+
+<p>
+  <a href="https://almansoor.info/"><img src="./assets/work/almansoor.svg" alt="Abdulaziz Al-Mansoor Real Estate — Web Developer · Website Manager · SEO Specialist. Property management in Dammam and Al Khobar."></a>
+</p>
+
+<p>
+  <a href="https://hamadlawfirm.sa/"><img src="./assets/work/hamad-law.svg" alt="Hamad Law Firm — Creator · Web Developer · Website Manager · SEO Specialist. Built the firm’s website from the ground up."></a>
+</p>
+
 <picture>
   <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/marwan7egazy/marwan7egazy/contribution-snake/profile-dashboard-mobile.svg">
   <img alt="GitHub activity for Marwan Hegazy, including contribution streaks, profile statistics, and a weekly contributions chart" src="https://raw.githubusercontent.com/marwan7egazy/marwan7egazy/contribution-snake/profile-stats.svg">
 </picture>
-
-## Selected work
-
-- **[Dar — Islam & Technology](https://darislamtech.com/)** — Building a nonprofit platform for Islamic learning and practical technology education.
-- **[Abdulaziz Al-Mansoor Real Estate](https://almansoor.info/)** — WordPress development and technical SEO for a property management website.
-- **[Hamad Law Firm](https://hamadlawfirm.sa/)** — WordPress site migration, search indexing, and technical SEO.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/marwan7egazy/marwan7egazy/contribution-snake/snake-dark.svg">

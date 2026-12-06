@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="168" height="51" viewBox="0 0 168 51" role="img" aria-labelledby="title">
+  <title id="title">Website</title>
+  <defs>
+    <linearGradient id="surface" x2="0%" y2="100%">
+      <stop stop-color="#252019"/>
+      <stop offset="100%" stop-color="#161512"/>
+    </linearGradient>
+  </defs>
+  <rect x=".5" y=".5" width="167" height="50" rx="12" fill="url(#surface)" stroke="#51412c"/>
+  <rect x="8" y="9" width="33" height="33" rx="9" fill="#382b1c" stroke="#584327"/>
+  <g transform="translate(14.5 15.5)" fill="none" stroke="#efba63" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="8"/><ellipse cx="10" cy="10" rx="3.5" ry="8"/><path d="M2 10h16"/></g>
+  <text x="49" y="31" fill="#f5eee2" font-family="system-ui, Arial, sans-serif" font-size="14.5" font-weight="650">Personal site</text>
+</svg>

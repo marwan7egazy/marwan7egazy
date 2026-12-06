@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="238"
+         viewBox="0 0 880 238" role="img" aria-labelledby="title description">
+  <title id="title">Contribution activity</title>
+  <desc id="description">Weekly contributions over the past 12 months.</desc>
+  <defs>
+    <linearGradient id="chart-fill" x2="0" y2="1">
+      <stop stop-color="#f3b859" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#f3b859" stop-opacity=".03"/>
+    </linearGradient>
+  </defs>
+  <style>
+    text {font-family:system-ui, sans-serif;fill:#f5efe5}
+    .card {fill:#181714;stroke:#44382a}
+    .grid {fill:none;stroke:#352e25}
+    .title {font-size:19px;font-weight:700}
+    .label,.metric {font-size:14px}
+    .muted,.axis {font-size:13px;fill:#c7baaa}
+    .metric,.unit {fill:#f3b859;font-weight:650}
+    .number {font-size:30px;font-weight:750}
+    .unit {font-size:14px}
+  </style>
+  
+      <rect class="card" x="0.5" y="0.5" width="879" height="237" rx="17"/>
+      <rect x="20" y="19" width="37" height="37" rx="10" fill="#392d1c"/>
+      <path transform="translate(29 28)" d="M0 14 H4 L8 5 L12 18 L16 10 H20" fill="none" stroke="#f3b859"
+            stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+      <text class="title" x="68" y="35">Contribution activity</text>
+      <text class="muted" x="68" y="54">Weekly contributions over the past 12 months</text><path class="grid" d="M58 200.0H853"/><text class="axis" x="48" y="204.0" text-anchor="end">0</text><path class="grid" d="M58 169.5H853"/><text class="axis" x="48" y="173.5" text-anchor="end">45</text><path class="grid" d="M58 139.0H853"/><text class="axis" x="48" y="143.0" text-anchor="end">90</text><path class="grid" d="M58 108.5H853"/><text class="axis" x="48" y="112.5" text-anchor="end">135</text><path class="grid" d="M58 78.0H853"/><text class="axis" x="48" y="82.0" text-anchor="end">180</text><polygon points="58,200 58.00,164.76 73.29,170.86 88.58,195.93 103.87,198.64 119.15,194.58 134.44,194.58 149.73,198.64 165.02,197.97 180.31,197.29 195.60,188.48 210.88,197.29 226.17,198.64 241.46,186.44 256.75,194.58 272.04,200.00 287.33,197.29 302.62,197.29 317.90,197.29 333.19,193.90 348.48,191.87 363.77,198.64 379.06,193.90 394.35,195.93 409.63,197.29 424.92,198.64 440.21,200.00 455.50,197.29 470.79,197.97 486.08,197.29 501.37,190.51 516.65,198.64 531.94,195.26 547.23,198.64 562.52,197.97 577.81,200.00 593.10,200.00 608.38,199.32 623.67,200.00 638.96,200.00 654.25,199.32 669.54,198.64 684.83,193.90 700.12,193.22 715.40,190.51 730.69,200.00 745.98,151.88 761.27,82.07 776.56,78.00 791.85,181.02 807.13,162.04 822.42,86.13 837.71,117.31 853.00,177.63 853.00,200" fill="url(#chart-fill)"/><polyline points="58.00,164.76 73.29,170.86 88.58,195.93 103.87,198.64 119.15,194.58 134.44,194.58 149.73,198.64 165.02,197.97 180.31,197.29 195.60,188.48 210.88,197.29 226.17,198.64 241.46,186.44 256.75,194.58 272.04,200.00 287.33,197.29 302.62,197.29 317.90,197.29 333.19,193.90 348.48,191.87 363.77,198.64 379.06,193.90 394.35,195.93 409.63,197.29 424.92,198.64 440.21,200.00 455.50,197.29 470.79,197.97 486.08,197.29 501.37,190.51 516.65,198.64 531.94,195.26 547.23,198.64 562.52,197.97 577.81,200.00 593.10,200.00 608.38,199.32 623.67,200.00 638.96,200.00 654.25,199.32 669.54,198.64 684.83,193.90 700.12,193.22 715.40,190.51 730.69,200.00 745.98,151.88 761.27,82.07 776.56,78.00 791.85,181.02 807.13,162.04 822.42,86.13 837.71,117.31 853.00,177.63" fill="none" stroke="#f3b859" stroke-width="2" stroke-linejoin="round"/><text class="axis" x="58.00" y="222" text-anchor="middle">Dec</text><text class="axis" x="210.88" y="222" text-anchor="middle">Feb</text><text class="axis" x="379.06" y="222" text-anchor="middle">May</text><text class="axis" x="531.94" y="222" text-anchor="middle">Jul</text><text class="axis" x="700.12" y="222" text-anchor="middle">Sep</text><text class="axis" x="853.00" y="222" text-anchor="middle">Dec</text>
+</svg>

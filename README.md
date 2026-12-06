@@ -10,4 +10,7 @@
 
 ###
 
-![](https://raw.githubusercontent.com/CompetitiveLin/Snake-in-Contribution-Grid/output/github-contribution-grid-snake.svg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/marwan7egazy/marwan7egazy/contribution-snake/snake-dark.svg">
+  <img alt="Snake animation of Marwan's GitHub contributions" src="https://raw.githubusercontent.com/marwan7egazy/marwan7egazy/contribution-snake/snake.svg">
+</picture>

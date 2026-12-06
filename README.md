@@ -1,4 +1,4 @@
-![Marwan Hegazy · Web Developer and SEO · @marwan7egazy · دار الإسلام والتقنية](./assets/profile-cover.png)
+![Marwan Hegazy · Web Developer and SEO · @marwan7egazy · marwan7egazy@gmail.com · دار الإسلام والتقنية](./assets/profile-cover.png)
 
 <p align="center">
   <a href="https://www.youtube.com/@Marwan7egazy"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&amp;logo=youtube&amp;logoColor=white" alt="YouTube (@Marwan7egazy)"></a>

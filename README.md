@@ -16,11 +16,11 @@
 </p>
 
 <p>
-  <a href="https://almansoor.info/"><img src="./assets/work/almansoor.svg" alt="Abdulaziz Al-Mansoor Real Estate — Web Developer · Website Manager · SEO Specialist. Property management in Dammam and Al Khobar."></a>
+  <a href="https://hamadlawfirm.sa/"><img src="./assets/work/hamad-law.svg" alt="Hamad Law Firm — Creator · Web Developer · Website Manager · SEO Specialist. Built the firm’s website from the ground up."></a>
 </p>
 
 <p>
-  <a href="https://hamadlawfirm.sa/"><img src="./assets/work/hamad-law.svg" alt="Hamad Law Firm — Creator · Web Developer · Website Manager · SEO Specialist. Built the firm’s website from the ground up."></a>
+  <a href="https://almansoor.info/"><img src="./assets/work/almansoor.svg" alt="Abdulaziz Al-Mansoor Real Estate — Web Developer · Website Manager · SEO Specialist. Property management in Dammam and Al Khobar."></a>
 </p>
 
 <picture>
